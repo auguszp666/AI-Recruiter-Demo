@@ -1,0 +1,9 @@
+streamlit
+python-dotenv
+pandas
+numpy
+pdfplumber
+sqlalchemy
+psycopg2-binary
+faiss-cpu
+openai
